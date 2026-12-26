@@ -35,7 +35,7 @@
  ------------------------------------------------------------------------------
  Guarda la posición (x, y) en píxeles reales del píxel que la GPU está
  calculando en esa ejecución. El origen (0, 0) está abajo a la izquierda;
- x crece hacia la derecha y y crece hacia arriba.
+ x crece hacia la derecha y crece hacia arriba.
 
  Lleva .5 porque la GPU evalúa el centro de cada píxel (un cuadro de 1 x 1):
  el primer píxel ocupa de 0.0 a 1.0, así que su centro es 0.5.
